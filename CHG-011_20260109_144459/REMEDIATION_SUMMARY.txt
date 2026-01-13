@@ -1,0 +1,73 @@
+
+================================================================================
+QNXT BATCH FILE REMEDIATION SUMMARY
+================================================================================
+
+Change Request ID: CHG-011
+Timestamp: 20260109_144459
+Date: 2026-01-09 14:45:00
+
+CHANGE DETAILS
+--------------------------------------------------------------------------------
+Database: PlanData
+Object Type: configuration
+Object Name: ServerName
+Change Type: configuration_change
+Description: QNXT server Name Change
+Impact Level: CRITICAL
+
+SERVER CONFIGURATION CHANGE
+--------------------------------------------------------------------------------
+Old Server: DC10QNXUNT01
+New Server: DC10QXTUNT01
+
+REMEDIATION RESULTS
+--------------------------------------------------------------------------------
+Total Files Processed: 3
+Successful Remediations: 3
+Failed Remediations: 0
+Success Rate: 100.0%
+
+OUTPUT LOCATIONS
+--------------------------------------------------------------------------------
+Remediated Files: C:\ai-agent-project_v2\qnxt_upgd_v3\outputs\remediation\CHG-011_20260109_144459
+Backup Files: C:\ai-agent-project_v2\qnxt_upgd_v3\outputs\backups\CHG-011_20260109_144459
+
+SUCCESSFULLY REMEDIATED FILES
+--------------------------------------------------------------------------------
+
+1. PKG_ALL_ELGOB_IDCards_Eligibility.bat
+   System: Eligibility Verification
+   Output: C:\ai-agent-project_v2\qnxt_upgd_v3\outputs\remediation\CHG-011_20260109_144459\Eligibility_Verification\PKG_ALL_ELGOB_IDCards_Eligibility.bat
+   Backup: C:\ai-agent-project_v2\qnxt_upgd_v3\outputs\backups\CHG-011_20260109_144459\PKG_ALL_ELGOB_IDCards_Eligibility.bat
+   Replacements: 1
+
+2. CAVO_PI.bat
+   System: Payment Integrity
+   Output: C:\ai-agent-project_v2\qnxt_upgd_v3\outputs\remediation\CHG-011_20260109_144459\Payment_Integrity\CAVO_PI.bat
+   Backup: C:\ai-agent-project_v2\qnxt_upgd_v3\outputs\backups\CHG-011_20260109_144459\CAVO_PI.bat
+   Replacements: 1
+
+3. Edit101_SP_QNXT_Batch.bat
+   System: QNXT Core
+   Output: C:\ai-agent-project_v2\qnxt_upgd_v3\outputs\remediation\CHG-011_20260109_144459\QNXT_Core\Edit101_SP_QNXT_Batch.bat
+   Backup: C:\ai-agent-project_v2\qnxt_upgd_v3\outputs\backups\CHG-011_20260109_144459\Edit101_SP_QNXT_Batch.bat
+   Replacements: 1
+
+NEXT STEPS
+--------------------------------------------------------------------------------
+1. Review remediated files in: C:\ai-agent-project_v2\qnxt_upgd_v3\outputs\remediation\CHG-011_20260109_144459
+2. Test batch files in non-production environment
+3. Validate server connectivity
+4. Deploy to production with approval
+5. Monitor ADF pipeline runs post-deployment
+6. Keep backups until validation complete
+
+ROLLBACK PROCEDURE
+--------------------------------------------------------------------------------
+If issues occur, restore original files from:
+C:\ai-agent-project_v2\qnxt_upgd_v3\outputs\backups\CHG-011_20260109_144459
+
+================================================================================
+END OF REPORT
+================================================================================
